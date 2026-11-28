@@ -1,0 +1,38 @@
+{
+    "Name":  "product_category_summary",
+    "Description":  "Data Product Gold: resumen de productos por categoria usando Apache Iceberg",
+    "TableType":  "EXTERNAL_TABLE",
+    "Parameters":  {
+                       "table_type":  "ICEBERG",
+                       "metadata_location":  "s3://ucv-data-platform/products/gold/product_category_summary/metadata/v1.metadata.json"
+                   },
+    "StorageDescriptor":  {
+                              "Columns":  [
+                                              {
+                                                  "Name":  "category",
+                                                  "Type":  "string"
+                                              },
+                                              {
+                                                  "Name":  "product_count",
+                                                  "Type":  "bigint"
+                                              },
+                                              {
+                                                  "Name":  "average_price",
+                                                  "Type":  "decimal(13,2)"
+                                              },
+                                              {
+                                                  "Name":  "total_stock",
+                                                  "Type":  "bigint"
+                                              }
+                                          ],
+                              "Location":  "s3://ucv-data-platform/products/gold/product_category_summary/",
+                              "InputFormat":  "org.apache.iceberg.mr.hive.HiveIcebergInputFormat",
+                              "OutputFormat":  "org.apache.iceberg.mr.hive.HiveIcebergOutputFormat",
+                              "SerdeInfo":  {
+                                                "SerializationLibrary":  "org.apache.iceberg.mr.hive.HiveIcebergSerDe",
+                                                "Parameters":  {
+                                                                   "serialization.format":  "1"
+                                                               }
+                                            }
+                          }
+}

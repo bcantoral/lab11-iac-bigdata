@@ -1,0 +1,5 @@
+﻿2026-11-28 16:58:31       1757 products/gold/product_category_summary/data/00000-1-b57ae722-127d-4946-8cea-6952a21db038-0-00001.parquet
+2026-11-28 16:58:31       6895 products/gold/product_category_summary/metadata/e84be7ea-42c9-41cc-8e38-a1e4cee53240-m0.avro
+2026-11-28 16:58:31       4465 products/gold/product_category_summary/metadata/snap-5065999882442003139-1-e84be7ea-42c9-41cc-8e38-a1e4cee53240.avro
+2026-11-28 16:58:32       2424 products/gold/product_category_summary/metadata/v1.metadata.json
+2026-11-28 16:58:32          1 products/gold/product_category_summary/metadata/version-hint.text

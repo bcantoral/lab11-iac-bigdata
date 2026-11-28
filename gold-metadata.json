@@ -1,0 +1,88 @@
+{
+  "format-version" : 2,
+  "table-uuid" : "04c6afd8-967e-4ecf-b302-e88fbbab1fa4",
+  "location" : "s3a://ucv-data-platform/products/gold/product_category_summary",
+  "last-sequence-number" : 1,
+  "last-updated-ms" : 1795903111676,
+  "last-column-id" : 4,
+  "current-schema-id" : 0,
+  "schemas" : [ {
+    "type" : "struct",
+    "schema-id" : 0,
+    "fields" : [ {
+      "id" : 1,
+      "name" : "category",
+      "required" : false,
+      "type" : "string"
+    }, {
+      "id" : 2,
+      "name" : "product_count",
+      "required" : false,
+      "type" : "long"
+    }, {
+      "id" : 3,
+      "name" : "average_price",
+      "required" : false,
+      "type" : "decimal(13, 2)"
+    }, {
+      "id" : 4,
+      "name" : "total_stock",
+      "required" : false,
+      "type" : "long"
+    } ]
+  } ],
+  "default-spec-id" : 0,
+  "partition-specs" : [ {
+    "spec-id" : 0,
+    "fields" : [ ]
+  } ],
+  "last-partition-id" : 999,
+  "default-sort-order-id" : 0,
+  "sort-orders" : [ {
+    "order-id" : 0,
+    "fields" : [ ]
+  } ],
+  "properties" : {
+    "owner" : "hadoop",
+    "write.parquet.compression-codec" : "zstd"
+  },
+  "current-snapshot-id" : 5065999882442003139,
+  "refs" : {
+    "main" : {
+      "snapshot-id" : 5065999882442003139,
+      "type" : "branch"
+    }
+  },
+  "snapshots" : [ {
+    "sequence-number" : 1,
+    "snapshot-id" : 5065999882442003139,
+    "timestamp-ms" : 1795903111676,
+    "summary" : {
+      "operation" : "append",
+      "spark.app.id" : "local-1795903097942",
+      "added-data-files" : "1",
+      "added-records" : "24",
+      "added-files-size" : "1757",
+      "changed-partition-count" : "1",
+      "total-records" : "24",
+      "total-files-size" : "1757",
+      "total-data-files" : "1",
+      "total-delete-files" : "0",
+      "total-position-deletes" : "0",
+      "total-equality-deletes" : "0",
+      "engine-version" : "3.5.4-amzn-0",
+      "app-id" : "local-1795903097942",
+      "engine-name" : "spark",
+      "iceberg-version" : "Apache Iceberg d15ff14 (commit d15ff144c77dff98552ddb3c39a86a1130fd4e32)"
+    },
+    "manifest-list" : "s3a://ucv-data-platform/products/gold/product_category_summary/metadata/snap-5065999882442003139-1-e84be7ea-42c9-41cc-8e38-a1e4cee53240.avro",
+    "schema-id" : 0
+  } ],
+  "statistics" : [ ],
+  "partition-statistics" : [ ],
+  "snapshot-log" : [ {
+    "timestamp-ms" : 1795903111676,
+    "snapshot-id" : 5065999882442003139
+  } ],
+  "metadata-log" : [ ]
+}
